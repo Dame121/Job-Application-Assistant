@@ -1,0 +1,7 @@
+openai
+PyPDF2
+python-docx
+streamlit
+pandas
+plotly
+agent-router-sdk
